@@ -29,3 +29,5 @@ Note: last time (lanie.work, Dec 19, 2026) the API could not finish the
 Workers Builds configuration because build-token creation required a
 Cloudflare API token secret; Lanie completed the connection in the
 dashboard. Expect the same here.
+
+Workers Builds connected Dec 20, 2026. Pushes to main deploy automatically.
