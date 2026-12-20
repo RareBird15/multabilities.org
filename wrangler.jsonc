@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "multabilities-org",
+  "compatibility_date": "2026-12-20",
+  "workers_dev": true,
+  "build": {
+    "command": "hugo"
+  },
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}
+// Workers Builds: Hugo pinned via HUGO_VERSION build variable.
+// Deploy command (dashboard setting): npx wrangler deploy

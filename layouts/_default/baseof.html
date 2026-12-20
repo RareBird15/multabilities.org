@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}MultAbilities — A community for multiply disabled people{{ else }}{{ .Title }} — MultAbilities{{ end }}</title>
+<meta name="description" content="MultAbilities is a community for multiply disabled people. Disabilities multiply and can conflict; here, multiplicity is the default.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header>
+<p class="site-brand"><a href="/"><img src="/images/multabilities-logo.png" alt="MultAbilities logo: a person in a wheelchair holding a white cane" width="72" height="72"> <span>MultAbilities</span></a></p>
+<nav aria-label="Main">
+<ul>
+<li><a href="/"{{ if .IsHome }} aria-current="page"{{ end }}>Home</a></li>
+<li><a href="/why-one-at-a-time-fails/"{{ if eq .RelPermalink "/why-one-at-a-time-fails/" }} aria-current="page"{{ end }}>Why One at a Time Fails</a></li>
+<li><a href="/vision-and-mission/"{{ if eq .RelPermalink "/vision-and-mission/" }} aria-current="page"{{ end }}>Vision and Mission</a></li>
+<li><a href="/join-our-groups/"{{ if eq .RelPermalink "/join-our-groups/" }} aria-current="page"{{ end }}>Join Our Groups</a></li>
+<li><a href="/take-the-course/"{{ if eq .RelPermalink "/take-the-course/" }} aria-current="page"{{ end }}>Take the Course</a></li>
+<li><a href="/get-involved/"{{ if eq .RelPermalink "/get-involved/" }} aria-current="page"{{ end }}>Get Involved</a></li>
+</ul>
+</nav>
+</header>
+<main id="main" tabindex="-1">
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+</main>
+<footer>
+<p>MultAbilities — a community for multiply disabled people. Founded July 2026. Not yet a registered nonprofit.</p>
+</footer>
+</body>
+</html>

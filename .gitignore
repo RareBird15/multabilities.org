@@ -1,0 +1,4 @@
+public/
+tools/
+.hugo_build.lock
+resources/
