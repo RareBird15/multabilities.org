@@ -62,6 +62,7 @@ We will not ask for your diagnoses. Access is built in, not earned, and nobody h
 <label><input type="checkbox" name="interests" value="Share a skill"> Share a skill</label>
 <label><input type="checkbox" name="interests" value="Write or edit"> Write or edit</label>
 <label><input type="checkbox" name="interests" value="Technical help"> Technical help</label>
+<label><input type="checkbox" name="interests" value="Help welcome people in another language"> Help welcome people in another language</label>
 <label><input type="checkbox" name="interests" value="Something else"> Something else</label>
 </fieldset>
 <div class="field">
