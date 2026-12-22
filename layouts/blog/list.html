@@ -1,0 +1,20 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+{{ if .Pages }}
+<h2>Posts</h2>
+<ul>
+{{ range .Pages.ByDate.Reverse }}
+<li>
+<a href="{{ .RelPermalink }}">{{ .Title }}</a>
+{{ if not .Date.IsZero }}<br>Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Monday, January 2, 2006" }}</time>{{ end }}
+{{ with .Description }}<br>{{ . }}{{ end }}
+</li>
+{{ end }}
+</ul>
+{{ else }}
+<h2>First roundup coming soon</h2>
+<p>The first &ldquo;this week in the groups&rdquo; roundup is coming. It will sum up what our groups share in reply to the first weekly prompt, as anonymized themes with no names or quotes.</p>
+<p>Until then, you can <a href="/join-our-groups/">join one of our groups</a> and be part of the conversation, or <a href="/blog/index.xml">subscribe to the MultAbilities blog RSS feed</a> so the first roundup comes to you.</p>
+{{ end }}
+{{ end }}
