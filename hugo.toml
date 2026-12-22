@@ -1,6 +1,9 @@
 baseURL = "https://multabilities.org/"
 locale = "en-us"
 title = "MultAbilities"
-disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+disableKinds = ["taxonomy", "term", "sitemap"]
+[outputs]
+home = ["HTML"]
+section = ["HTML", "RSS"]
 [markup.goldmark.renderer]
 unsafe = true
