@@ -1,0 +1,11 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ if not .Date.IsZero }}
+<p>Published <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Monday, January 2, 2006" }}</time></p>
+{{ end }}
+{{ .Content }}
+<h2>Join the conversation</h2>
+<p>These roundups share anonymized themes only: no names, no quotes, and no identifying details. The conversation itself happens in our groups.</p>
+<p><a href="/join-our-groups/">Join one of our groups</a> to answer next week&rsquo;s prompt. You don&rsquo;t need a diagnosis to belong here, and being present counts.</p>
+<p><a href="/blog/">Back to the MultAbilities blog</a>, or <a href="/blog/index.xml">subscribe to the MultAbilities blog RSS feed</a>.</p>
+{{ end }}
