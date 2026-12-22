@@ -24,7 +24,19 @@ Use this form to say hello and where you might fit. Name and email are the only 
 
 We will not ask for your diagnoses. Access is built in, not earned, and nobody has to disclose medical details to help. If there is something you want us to know, the last box is yours.
 
-<form action="https://formspree.io/f/mkjbqbok" method="POST">
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
+<noscript>
+<p>JavaScript is required for the form. If you use a no-JS setup, email <a href="mailto:lanie@lanie.work">lanie@lanie.work</a> instead. That inbox is the accessibility fallback when the form is not usable.</p>
+</noscript>
+
+<form action="/api/get-involved" method="POST">
+<input type="hidden" name="form_loaded_at" id="form-loaded-at" value="">
+<script>document.getElementById("form-loaded-at").value = Date.now();</script>
+<div style="display:none;" aria-hidden="true">
+<label for="contact-fax-ext">Leave this field blank</label>
+<input type="text" id="contact-fax-ext" name="contact_fax_ext" autocomplete="off" tabindex="-1">
+</div>
 <div class="field">
 <label for="name">Name (required)</label>
 <input type="text" id="name" name="name" autocomplete="name" required>
@@ -57,6 +69,7 @@ We will not ask for your diagnoses. Access is built in, not earned, and nobody h
 <p class="help" id="message-help">Messy thoughts are welcome. You do not need a polished pitch.</p>
 <textarea id="message" name="message" rows="6" aria-describedby="message-help"></textarea>
 </div>
+<div class="cf-turnstile" data-sitekey="0x4AAAAAAC0wIh80xt8wpPtR" data-action="get_involved"></div>
 <button type="submit">Send</button>
 </form>
 
