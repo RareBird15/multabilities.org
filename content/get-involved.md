@@ -27,7 +27,7 @@ We will not ask for your diagnoses. Access is built in, not earned, and nobody h
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
 <noscript>
-<p>JavaScript is required for the form. If you use a no-JS setup, email <a href="mailto:lanie@lanie.work">lanie@lanie.work</a> instead. That inbox is the accessibility fallback when the form is not usable.</p>
+<p>JavaScript is required for the form. If you use a no-JS setup, email <a href="mailto:hello@multabilities.org">hello@multabilities.org</a> instead. That inbox is the accessibility fallback when the form is not usable.</p>
 </noscript>
 
 <form action="/api/get-involved" method="POST">
@@ -75,6 +75,8 @@ We will not ask for your diagnoses. Access is built in, not earned, and nobody h
 </form>
 
 Submissions go to Lanie's inbox. Replies may take a while. That is capacity, not disinterest, and it applies to us too.
+
+Prefer email? Write to [hello@multabilities.org](mailto:hello@multabilities.org).
 
 ## Not ready?
 
