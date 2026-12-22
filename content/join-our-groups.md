@@ -40,7 +40,7 @@ Best for: the more technical crowd, and people who like live chat they can read 
 
 The working community, where what is being built can be seen and joined. This is where MultAbilities Academy is taking shape.
 
-Joining is by email request, because Slack invite links expire. Email [lanie@lanie.work](mailto:lanie@lanie.work) and mention MultAbilities, and you will get an invite.
+Joining is by email request, because Slack invite links expire. Email [hello@multabilities.org](mailto:hello@multabilities.org) and mention Slack, and you will get an invite.
 
 Best for: people who want to help build, and allies who want to carry tasks.
 
