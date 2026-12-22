@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}MultAbilities — A community for multiply disabled people{{ else }}{{ .Title }} — MultAbilities{{ end }}</title>
-<meta name="description" content="MultAbilities is a community for multiply disabled people. Disabilities multiply and can conflict; here, multiplicity is the default.">
+<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}MultAbilities is a community for multiply disabled people. Disabilities multiply and can conflict; here, multiplicity is the default.{{ end }}">
+<link rel="alternate" type="application/rss+xml" title="MultAbilities Blog" href="/blog/index.xml">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="stylesheet" href="/css/style.css">
 </head>
@@ -19,13 +20,16 @@
 <li><a href="/vision-and-mission/"{{ if eq .RelPermalink "/vision-and-mission/" }} aria-current="page"{{ end }}>Vision and Mission</a></li>
 <li><a href="/join-our-groups/"{{ if eq .RelPermalink "/join-our-groups/" }} aria-current="page"{{ end }}>Join Our Groups</a></li>
 <li><a href="/take-the-course/"{{ if eq .RelPermalink "/take-the-course/" }} aria-current="page"{{ end }}>Take the Course</a></li>
+<li><a href="/blog/"{{ if eq .Section "blog" }} aria-current="page"{{ end }}>Blog</a></li>
 <li><a href="/get-involved/"{{ if eq .RelPermalink "/get-involved/" }} aria-current="page"{{ end }}>Get Involved</a></li>
 </ul>
 </nav>
 </header>
 <main id="main" tabindex="-1">
+{{ block "main" . }}
 <h1>{{ .Title }}</h1>
 {{ .Content }}
+{{ end }}
 </main>
 <footer>
 <p>MultAbilities — a community for multiply disabled people. Founded July 2026. Not yet a registered nonprofit.</p>
