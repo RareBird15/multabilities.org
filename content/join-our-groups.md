@@ -4,6 +4,14 @@ title: "Join Our Groups"
 
 MultAbilities lives in several places, on purpose. Each platform reaches a different audience, so pick the door that fits how you communicate. You do not have to join all of them. You do not have to post, perform, or keep up in any of them. Being present counts, and pausing is allowed.
 
+## Reading in another language?
+
+MultAbilities runs in English right now, because that is the language we have. If English is not your first language, you are still welcome here.
+
+Your browser can translate this whole site: Chrome, Edge, and Safari all have a "Translate this page" option. In our Facebook group, Facebook translates posts for you, look for "See translation" under a post.
+
+If you join and post in your language, we will use translation tools to read and answer as best we can. And if you would like to help MultAbilities welcome people in your language someday, tell us on the Get involved page.
+
 ## The forum
 
 Our searchable, linkable home for questions, resources, and answers that should still help someone next year. Public to read, open to join. Start with the welcome post, and use the Check-ins chat for small daily things. Chat messages there delete after 90 days. Private messages are kept.
