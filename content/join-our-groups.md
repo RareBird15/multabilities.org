@@ -14,11 +14,11 @@ Best for: people who like reading and writing at their own pace, and anyone who 
 
 ## Facebook
 
-Multiple Disabilities Peer to Peer Support Group, our broad hub for connection and shared community history. It keeps its original name from before the community merger. This is where most of our people are right now.
+Multiple Disabilities Peer Support: MultAbilities, our broad hub for connection and shared community history. This is where most of our people are right now.
 
 Best for: people already on Facebook, and anyone who found us through a share.
 
-[Multiple Disabilities Peer to Peer Support Group on Facebook](https://www.facebook.com/groups/multipledisabilities)
+[Multiple Disabilities Peer Support: MultAbilities on Facebook](https://www.facebook.com/groups/multabilities)
 
 ## Discord
 
