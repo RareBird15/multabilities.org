@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}MultAbilities — A community for multiply disabled people{{ else }}{{ .Title }} — MultAbilities{{ end }}</title>
 <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}MultAbilities is a community for multiply disabled people. Disabilities multiply and can conflict; here, multiplicity is the default.{{ end }}">
+<meta property="og:site_name" content="MultAbilities">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ if .IsHome }}MultAbilities — A community for multiply disabled people{{ else }}{{ .Title }} — MultAbilities{{ end }}">
+<meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}MultAbilities is a community for multiply disabled people. Where every part of you belongs.{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="https://multabilities.org/images/multabilities-opengraph.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MultAbilities. Where every part of you belongs. For multiply disabled people. No diagnosis needed.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://multabilities.org/images/multabilities-opengraph.png">
+<meta name="twitter:image:alt" content="MultAbilities. Where every part of you belongs. For multiply disabled people. No diagnosis needed.">
 <link rel="alternate" type="application/rss+xml" title="MultAbilities Blog" href="/blog/index.xml">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="stylesheet" href="/css/style.css">
