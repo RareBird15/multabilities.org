@@ -7,6 +7,7 @@ footer{border-top:1px solid #666;margin-top:2rem;font-size:1rem}
 .site-brand{margin:0;font-size:1.6rem;font-weight:700}
 .site-brand a{display:inline-flex;align-items:center;gap:.75rem;color:#0b5563;text-decoration:none}
 .site-brand img{border-radius:.5rem}
+.site-slogan{margin:.25rem 0 0;font-style:italic;color:#0b4550}
 nav ul{list-style:none;display:flex;flex-wrap:wrap;gap:.4rem 1.1rem;padding:0;margin:.8rem 0 0}
 nav a{color:#0b5563}
 a{color:#0b5563;text-decoration:underline;text-underline-offset:.15em}
@@ -32,7 +33,7 @@ button:hover{background:#083f49}
 :root{color-scheme:dark}
 body{background:#14181a;color:#f0f0f0}
 header{border-bottom-color:#5fc4d4}footer{border-top-color:#999}
-.site-brand a,nav a,a{color:#7fd4e6}h2{color:#a8e2ef}
+.site-brand a,nav a,a{color:#7fd4e6}h2,.site-slogan{color:#a8e2ef}
 fieldset{border-color:#5fc4d4}
 input[type="text"],input[type="email"],textarea{background:#1e2427;color:#f0f0f0;border-color:#bbb}
 button{background:#0b5563;border-color:#5fc4d4}
