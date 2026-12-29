@@ -3,7 +3,7 @@ title: "Blog"
 description: "Weekly roundups of what the MultAbilities groups are discussing, shared as anonymized themes."
 ---
 
-This is where we share what the MultAbilities groups are talking about each week.
+This blog carries two kinds of posts. Essays are our position pieces: the arguments and framework writing behind MultAbilities, published occasionally. Community Roundups are weekly, and share what the MultAbilities groups are talking about.
 
 Each roundup sums up the themes from our weekly prompt. We share the ideas, not the people: no names, no quotes, and no details that could identify anyone. The groups stay a closed room. This page just lets you see what kind of conversation happens inside.
 
