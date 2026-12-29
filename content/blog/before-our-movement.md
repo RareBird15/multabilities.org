@@ -1,10 +1,8 @@
 ---
 title: "Before Our Movement"
 date: 2026-12-29
-tags:
-  - multiple-disabilities
-  - disability-rights
-  - multabilities
+categories:
+  - Essays
 slug: before-our-movement
 description: >
   Multiply disabled people are about 29.6 million adults in the
