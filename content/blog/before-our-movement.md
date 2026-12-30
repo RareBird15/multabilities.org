@@ -49,3 +49,17 @@ The disability rights movement began when disabled people stopped accepting that
 We're multiply disabled. We're about 29.6 million strong. And we're done being counted once and described never.
 
 Where every part of you belongs. All of you. At the same time.
+
+## Sources
+
+- The 29.6 million figure, and the estimate that people with more than one disability type are about 44% of disabled adults: Varadaraj et al., JAMA Network Open (2021), analyzing CDC Behavioral Risk Factor Surveillance System data from 2019. https://pubmed.ncbi.nlm.nih.gov/34673966/
+- The 28.7% any-disability figure and the type-by-type percentages: CDC Disability and Health Data System, 2022. https://www.cdc.gov/dhds/datasets/
+- The explanation that a person with two or more disability types is counted once in the any-disability total: CDC Disability and Health Data System FAQ. https://www.cdc.gov/dhds/faq/index.html
+- The finding that about 44% of working-age disabled adults living in the community report more than one type of difficulty: KFF analysis of the 2022 American Community Survey. https://www.kff.org/medicaid/working-age-adults-with-disabilities-living-in-the-community/
+- Labor force participation and poverty by number of disability types: CDC MMWR (2016), National Health Interview Survey, 2011–2014. https://www.cdc.gov/mmwr/volumes/65/wr/mm6538a1.htm
+- Frequent mental distress by number of disability types: CDC MMWR (2020), Behavioral Risk Factor Surveillance System, 2018. https://pmc.ncbi.nlm.nih.gov/articles/PMC7499832/
+- Social Security records capturing no more than two impairments, and publications usually reporting only the primary one: Social Security Bulletin, Vol. 79, No. 3 (2019), National Beneficiary Survey. https://www.ssa.gov/policy/docs/ssb/v79n3/v79n3p21.html
+- The special education “multiple disabilities” count, 125,167 of 7,259,425 students served in 2021–22: National Center for Education Statistics, Digest of Education Statistics, Table 204.50. https://nces.ed.gov/programs/digest/d22/tables/dt22_204.50.asp?current=yes
+- The finding that 27.7% of children with disabilities have more than one disability type: U.S. Census Bureau, ACS Brief ACSBR-006 (2021), 2019 American Community Survey. https://www.census.gov/content/dam/Census/library/publications/2021/acs/acsbr-006.pdf
+- The finding that about 1% of accessibility research papers focused on people with multiple disabilities: Mack et al., CHI 2021, a survey of 836 papers from 1994–2019. https://arxiv.org/abs/2101.04271
+
