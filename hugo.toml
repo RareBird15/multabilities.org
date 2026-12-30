@@ -1,7 +1,6 @@
 baseURL = "https://multabilities.org/"
 locale = "en-us"
 title = "MultAbilities"
-disableKinds = ["sitemap"]
 [taxonomies]
 category = "categories"
 [outputs]
