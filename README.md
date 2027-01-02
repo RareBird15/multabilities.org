@@ -3,7 +3,7 @@
 Hugo static site for MultAbilities, deployed as an assets-only Cloudflare
 Worker named `multabilities-org`. Approved page text: Dec 20, 2026.
 
-Build: `hugo` (Hugo extended 0.173.2, matching lanie.work; pinned in
+Build: `hugo` (Hugo extended 0.174.0, matching lanie.work; pinned in
 `mise.toml` for local work and via the `HUGO_VERSION` build variable in
 Cloudflare Workers Builds). Output: `public/`.
 
@@ -23,7 +23,7 @@ Connect this repository in the Cloudflare dashboard (Workers & Pages →
 - Deploy command: `npx wrangler deploy`
 - Preview command: `npx wrangler preview`
 - Path: `/`
-- Build variable: `HUGO_VERSION=0.173.2`
+- Build variable: `HUGO_VERSION=0.174.0`
 
 Note: last time (lanie.work, Dec 19, 2026) the API could not finish the
 Workers Builds configuration because build-token creation required a
